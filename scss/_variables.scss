@@ -1,8 +1,15 @@
-$color-fondo: (205deg,rgba(42, 123, 155, 1) 0%, rgba(87, 199, 133, 1) 22%, rgba(237, 221, 83, 1) 80%);
-$color-primario: #F5DD90;
-$color-secundario: #F68E5F;
-$color-terciario: #586BA4;
-$color-oscuro: #324376;
-$color-blanco: #FFF;
+// ========== VARIABLES DE PODER ==========
+$color-dorado: #f5b042;
+$color-rojo-fuego: #e63946;
+$color-azul-profundo: #1d3557;
+$color-oscuro: #0d0d14;
+$color-blanco: #ffffff;
+$color-gris-humo: #e0e0e0;
 
-$fuente: Arial;
+$fondo-gradiente: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 50%, #0f0f1a 100%);
+$sombra-fuerte: 0 25px 40px -12px rgba(0, 0, 0, 0.6);
+$sombra-dorada: 0 0 15px rgba(245, 176, 66, 0.3);
+$transicion-suave: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+
+$fuente-principal: 'Inter', sans-serif;
+$fuente-titulos: 'Bebas Neue', cursive;

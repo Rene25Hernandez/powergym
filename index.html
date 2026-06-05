@@ -1,60 +1,108 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AHD1-1</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>PowerGym | Entrenamiento de Élite</title>
+    <!-- Fuentes e iconos -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&family=Bebas+Neue&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- CSS compilado -->
+    <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
     <header class="header">
-        <h1>Gimnacio Fit</h1>
-        <link rel="stylesheet" href="css/styles.css">
+        <div class="logo">
+            <i class="fas fa-dumbbell"></i>
+            <span>POWERGYM</span>
+        </div>
+        <div class="nav-links">
+            <a href="#planes">Planes</a>
+            <a href="#entrenadores">Entrenadores</a>
+            <a href="#contacto">Contacto</a>
+        </div>
     </header>
 
     <section class="hero">
-        <h2>Transforma tu Cuerpo</h2>
+        <h2>TRANSFORMA TU CUERPO<br>LIBERA TU PODER</h2>
+        <p>Entrenamientos de alto rendimiento, coaching personalizado y la mejor comunidad fitness. ¡Supera tus límites!</p>
+        <button class="btn-hero" onclick="Inscribete('Élite')">EMPIEZA AHORA</button>
     </section>
 
     <main class="contenedor">
-        <!-- PLANES -->
-         <h2>Planes</h2>
-         <section class="grid-planes">
+        <h2 id="planes">🔥 PLANES DE PODER</h2>
+        <section class="grid-planes">
             <div class="card">
-                <h3>Básico</h3>
-                <p>Acceso general al Gimnacio</p>
-                <button onclick="Inscribete('Basico')">Inscribete</button>
+                <div class="hover-image">
+                    <i class="fas fa-walking"></i> <span>Acceso ilimitado</span>
+                </div>
+                <h3>BÁSICO</h3>
+                <p>Acceso general al gimnasio • Horario flexible</p>
+                <div class="precio">Q 299.99/mes</div>
+                <button onclick="Inscribete('Básico')">INSCRIBIRME <i class="fas fa-arrow-right"></i></button>
             </div>
             <div class="card">
-                <h3>Premium</h3>
-                <p>Clases Grupales</p>
-                <button onclick="Inscribete('Premium')">Inscribete</button>
+                <div class="hover-image">
+                    <i class="fas fa-users"></i> <span>Clases grupales + Sauna</span>
+                </div>
+                <h3>PREMIUM</h3>
+                <p>Clases grupales • Zona wellness • Eventos exclusivos</p>
+                <div class="precio">Q 499.99/mes</div>
+                <button onclick="Inscribete('Premium')">INSCRIBIRME <i class="fas fa-arrow-right"></i></button>
             </div>
             <div class="card">
-                <h3>Pro</h3>
-                <p>Entrenador Personal</p>
-                <button onclick="Inscribete('Pro')">Inscribete</button>
+                <div class="hover-image">
+                    <i class="fas fa-user-check"></i> <span>Entrenador 1:1 + Nutrición</span>
+                </div>
+                <h3>PRO <span style="font-size: 0.8rem;">✨</span></h3>
+                <p>Entrenador personal • Plan de comidas • Seguimiento semanal</p>
+                <div class="precio">Q 999.99/mes</div>
+                <div class="badge">MÁS VENDIDO</div>
+                <button onclick="Inscribete('Pro')">INSCRIBIRME <i class="fas fa-arrow-right"></i></button>
             </div>
-         </section>
+            <div class="card">
+                <div class="hover-image">
+                    <i class="fas fa-crown"></i> <span>Acceso a todo + Eventos</span>
+                </div>
+                <h3>ÉLITE</h3>
+                <p>Todo lo anterior + spa, acceso 24/7 y merch oficial</p>
+                <div class="precio">Q 1299.99/mes</div>
+                <button onclick="Inscribete('Élite')">INSCRIBIRME <i class="fas fa-arrow-right"></i></button>
+            </div>
+        </section>
 
-         <!-- ENTRENADORES -->
-         <h2>ENTRENADORES</h2>
-         <section class="grid-entrenadores">
+        <h2 id="entrenadores">💪 ENTRENADORES DE ÉLITE</h2>
+        <section class="grid-entrenadores">
             <div class="card">
+                <div class="hover-image">
+                    <i class="fas fa-dumbbell"></i> <span>Fuerza • Powerlifting</span>
+                </div>
                 <h3>David Roberto</h3>
-                <p>Entrenador de Fuerza</p>
-                <button onclick="entrenador('David Roberto')">Selecciona a tu Entrenador</button>
+                <p>🏆 Especialista en Fuerza y Acondicionamiento</p>
+                <button onclick="entrenador('David Roberto')">SELECCIONAR <i class="fas fa-handshake"></i></button>
             </div>
             <div class="card">
+                <div class="hover-image">
+                    <i class="fas fa-running"></i> <span>CrossFit • Resistencia</span>
+                </div>
                 <h3>Dalia Rodriguez</h3>
-                <p>Entrenador Crossfit</p>
-                <button onclick="entrenador('Dalia Rodriguez')">Selecciona a tu Entrenador</button>
+                <p>⚡ Coach CrossFit Nivel 3 • Atleta competitiva</p>
+                <button onclick="entrenador('Dalia Rodriguez')">SELECCIONAR <i class="fas fa-handshake"></i></button>
             </div>
-         </section>
+            <div class="card">
+                <div class="hover-image">
+                    <i class="fas fa-spa"></i> <span>Yoga • Movilidad</span>
+                </div>
+                <h3>Ana Guerrero</h3>
+                <p>🧘 Especialista en recuperación activa y movilidad</p>
+                <button onclick="entrenador('Ana Guerrero')">SELECCIONAR <i class="fas fa-handshake"></i></button>
+            </div>
+        </section>
     </main>
 
     <footer class="footer">
-        <p>2026 Gimnacio Fit</p>
-
+        <p>© 2026 POWERGYM — Entrena como un titán. Todos los derechos reservados.</p>
+        <p style="margin-top: 0.5rem;"><i class="fas fa-heart" style="color: #e63946;"></i> Resultados reales, compromiso real</p>
     </footer>
 
     <script src="js/app.js"></script>
